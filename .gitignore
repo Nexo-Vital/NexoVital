@@ -15,3 +15,9 @@ evidencias-nube/
 # Base de paises real de MaxMind (licencia GeoLite2: no se versiona). Las de
 # prueba con datos inventados viven en Back_NexoVital/src/test/resources/geoip.
 GeoLite2-*.mmdb
+
+# OS / IDE artifacts
+.DS_Store
+.idea/
+*.attach_pid*
+attach_pid*
